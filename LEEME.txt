@@ -1,0 +1,7 @@
+SISTEMA ASISTENCIAS.PRO - C.E.N. (La Rioja)
+1. Copiar la carpeta "cen" a MAMP/htdocs e iniciar Apache y MySQL.
+2. Editar config.php: poner en DB_PORT el "MySQL Port" de MAMP (Windows 3306 / Mac 8889).
+3. Abrir http://localhost/cen/install.php (o :8888) UNA vez. Reinicia los datos.
+4. Entrar a http://localhost/cen/
+CUENTAS: creador/creador123 | directivo/dir123 | preceptor5/prec123 (5° y 6°) | preceptor1/prec123 (1° a 4°)
+profesor/prof123 y profesor2/prof123 (clave extra: extra123) | alumno4/alum123 | alumno5/alum123
